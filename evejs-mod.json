@@ -1,0 +1,52 @@
+{
+  "author": {
+    "id": "au-mwxs4qg1v75i",
+    "keyId": "8596438f3c87",
+    "name": "神秘大肥鱼"
+  },
+  "category": "舰船",
+  "changelog": "",
+  "conflicts": [],
+  "delisted": false,
+  "description": "艾玛超旗舰级无畏舰，帝国海军联合大肥鱼研究所对神示级海军型的强化改造型。",
+  "displayName": "神祇级无畏舰",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class/releases/download/v1.0.12/evejs-shenqi-class-1.0.12.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261125.3",
+    "261126.2"
+  ],
+  "featured": false,
+  "highlights": [
+    "船型：`990016`，克隆自神示级海军型 `73790`，外观/涂装映射神示级海军型。",
+    "定位：XL 超大型旗舰，8 高 / 8 中 / 8 低，3 个超大型改装件槽，装甲抗性、旗舰能量炮台与电容战强化。",
+    "加成面板：11 条“艾玛无畏舰操作*每升一级”+ 8 条“特有加成”，格式与神示级海军型/破坏者级一致。",
+    "结算：每级加成按角色实际技能等级缩放；装甲抗性吃完 5 级为 `72/58/37/30`；立体炸弹固定 `-80%` 周期 / `-90%` 电容；锁定 500 km、目标锁定数 35。",
+    "客户端：`types` / `typedogma` / `typelist` / 本地化 / `infobubbles` / `skins` / `dogmaeffects` / `requiredskillsfortypes` 由 `tools/patch-client.js` 幂等打入；加成槽只从客户端效果表根表里选（1.0.8 起），写入后用 `tools/verify-client.js` 回读核对。",
+    "服务端：`loader.js` 启动时向 `referenceData` 注入 `itemTypes` / `shipTypes` / `typeDogma` / `shipDogmaAttributes`；不直接改服务端静态文件。",
+    "依赖：`evejs-dafeiyu-armory`（`loadAfter`），武装库负责三件新装备与统一客户端基线。"
+  ],
+  "history": [],
+  "id": "evejs-shenqi-class",
+  "publishedAt": "2026-12-06",
+  "readme": [
+    "艾玛超旗舰级无畏舰，帝国海军联合大肥鱼研究所对神示级海军型的强化改造型。面板 11 条每级 + 8 条特有；每级加成按实际技能等级结算：旗舰能量炮伤害 50%、射速 10%、跟踪速度 150%、启动消耗降低 15%、失准范围 100%、最佳射程 100%；特有加成旗舰能量炮伤害 50%。装甲抗性吃完 5 级为 72/58/37/30，护盾 20/30/50/60，立体炸弹固定 -80% 周期 / -90% 电容，锁定 500 km、目标锁定数 35。"
+  ],
+  "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
+  "requiresRestart": true,
+  "sha256": "eb75103d5e3bb42ed00d6e89effdf22d1683128212624b806e021709ddb63065",
+  "sizeBytes": 614137,
+  "tags": [
+    "舰船",
+    "无畏舰",
+    "艾玛",
+    "旗舰",
+    "新船"
+  ],
+  "version": "1.0.12"
+}
