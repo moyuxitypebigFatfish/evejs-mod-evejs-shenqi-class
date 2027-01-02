@@ -5,7 +5,7 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "修复面板加成问题",
+  "changelog": "修复注入问题",
   "conflicts": [],
   "delisted": false,
   "description": "艾玛超旗舰级无畏舰，帝国海军联合大肥鱼研究所对神示级海军型的强化改造型。面板 11 条每级 + 8 条特有；每级加成按实际技能等级结算：旗舰能量炮伤害 25%、射速 5%、跟踪速度 150%、启动消耗降低 15%、失准范围 50%、最佳射程 50%；特有加成旗舰能量炮伤害 20%。船体护盾 551,750 / 装甲 1,530,000 / 结构 1,530,000。装甲抗性吃完 5 级为 72/58/37/30，护盾 20/30/50/60，立体炸弹 -80% 周期 / -90% 电容，锁定 500 km、目标锁定数 35。1.0.19 起跃迁核心强度走 105 负值 + 效果 670（104=-50），1.0.20 未动。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class/releases/download/v1.0.31/evejs-shenqi-class-1.0.31.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class/releases/download/v1.0.33/evejs-shenqi-class-1.0.33.zip"
     }
   ],
   "evejsVersions": [
@@ -35,14 +35,14 @@
   ],
   "history": [],
   "id": "evejs-shenqi-class",
-  "publishedAt": "2026-12-29",
+  "publishedAt": "2027-01-02",
   "readme": [
     "艾玛超旗舰级无畏舰，帝国海军联合大肥鱼研究所对神示级海军型的强化改造型。面板 11 条每级 + 8 条特有；每级加成按实际技能等级结算：旗舰能量炮伤害 25%、射速 5%、跟踪速度 150%、启动消耗降低 15%、失准范围 50%、最佳射程 50%；特有加成旗舰能量炮伤害 20%。装甲抗性吃完 5 级为 72/58/37/30，护盾 20/30/50/60，立体炸弹固定 -80% 周期 / -90% 电容，锁定 500 km、目标锁定数 35。"
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
   "requiresRestart": true,
-  "sha256": "1c48c60312421c837fa49720539bb30102096758ff5b233f2cda31c3e14e202a",
-  "sizeBytes": 541668,
+  "sha256": "cd1586c74fde1e00bea544f93293c01b158dea4c965c5622ddc16f10067838a3",
+  "sizeBytes": 545783,
   "tags": [
     "舰船",
     "无畏舰",
@@ -51,5 +51,5 @@
     "新船",
     "神祇级"
   ],
-  "version": "1.0.31"
+  "version": "1.0.33"
 }
